@@ -44,21 +44,18 @@ print("Number of fuel stations:", len(fuel_stations))
 print("Dataset CRS:", fuel_stations.crs)
 
 # =====================================================
-# 4. Create unique fuel-station IDs
+# 4. Preserve or create unique fuel-station IDs
 # =====================================================
 
-station_ids = [
-    f"FS{number:03d}"
-    for number in range(1, len(fuel_stations) + 1)
-]
-
-fuel_stations.insert(
-    0,
-    "Station_ID",
-    station_ids
-)
-
-print("\nUnique station IDs created successfully.")
+if "Station_ID" in fuel_stations.columns:
+    print("\nExisting Station_ID values preserved successfully.")
+else:
+    station_ids = [
+        f"FS{number:03d}"
+        for number in range(1, len(fuel_stations) + 1)
+    ]
+    fuel_stations.insert(0, "Station_ID", station_ids)
+    print("\nUnique station IDs created successfully.")
 
 print("\nFirst five station IDs:")
 print(

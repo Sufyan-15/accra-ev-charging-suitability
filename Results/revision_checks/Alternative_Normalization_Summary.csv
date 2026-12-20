@@ -1,0 +1,2 @@
+Alternative_Normalisation,Number_of_Stations,Spearman_Rho,Spearman_P_Value,Mean_Absolute_Rank_Change,Median_Absolute_Rank_Change,Maximum_Absolute_Rank_Change,Baseline_Top_10_Retained,Baseline_Top_10_Retained_Percent,Baseline_Top_22_Retained,Baseline_Top_22_Retained_Percent
+Rank-based percentile,232,0.9830180592305504,2.3393023392584145e-171,8.637931034482758,6.0,45,7,70.0,18,81.81818181818183

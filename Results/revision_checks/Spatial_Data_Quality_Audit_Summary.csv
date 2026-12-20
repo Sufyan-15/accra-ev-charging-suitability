@@ -1,0 +1,8 @@
+Dataset,Number_of_Records,Missing_Geometries,Invalid_Geometries,Unexpected_Geometry_Types,Missing_Names,Duplicate_ID_Records,Exact_Coordinate_Duplicate_Records,Near_Duplicate_Pairs_Within_20m,Coordinates_Outside_Accra_Bounds,CRS
+Fuel stations - final MCDA,232,0,0,0,22,0,0,0,0,EPSG:32630
+Fuel stations - source,232,0,0,0,22,0,0,0,0,EPSG:32630
+Universities,25,0,0,0,0,0,0,0,0,EPSG:4326
+Markets,30,0,0,0,5,0,0,0,0,EPSG:4326
+Shopping malls,16,0,0,0,2,0,0,0,0,EPSG:4326
+Transport terminals,72,0,0,0,13,0,0,4,0,EPSG:4326
+Electrical substations,9,0,0,0,3,0,0,0,0,EPSG:4326

@@ -1,0 +1,2 @@
+Alternative_Aggregation,Number_of_Stations,Zero_Aggregate_Scores,Spearman_Rho,Spearman_P_Value,Mean_Absolute_Rank_Change,Median_Absolute_Rank_Change,Maximum_Absolute_Rank_Change,Baseline_Top_10_Retained,Baseline_Top_10_Retained_Percent,Baseline_Top_22_Retained,Baseline_Top_22_Retained_Percent
+Equal-weight geometric mean,232,2,0.9517227328760667,5.893739351715752e-120,13.375,11.0,140,10,100.0,21,95.45454545454545

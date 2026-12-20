@@ -20,6 +20,10 @@ Data/
 
 The scripts create `Data/Processed/` and `Data/Final/` outputs during execution.
 
+## Fuel-station duplicate correction
+
+The original OpenStreetMap extraction contained 234 records. Manual comparison confirmed that FS170 duplicated the physical station retained as FS019 and that FS103 duplicated the station retained as FS020. The revised analytical dataset therefore contains 232 unique fuel stations. When reproducing the workflow from the archived 234-record extract, run `13H_Remove_Confirmed_Fuel_Station_Duplicates.py` once before `02_Data_Preparation.py`. The script preserves the retained identifiers and writes `Results/Fuel_Station_Deduplication_Log.csv`.
+
 ## OpenStreetMap-derived vector data
 
 Fuel stations, universities, markets, shopping malls, transport terminals and electrical substations were extracted from [OpenStreetMap](https://www.openstreetmap.org) through [Overpass Turbo](https://overpass-turbo.eu).

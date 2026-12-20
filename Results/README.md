@@ -1,13 +1,14 @@
 # Generated results
 
-This folder receives tabular and spatial outputs produced by the analytical scripts. Generated results are excluded from version control by default until the final publication files have been selected and checked.
+This folder receives tabular and spatial outputs produced by the analytical scripts. Large generated files are excluded from version control by default.
 
-Principal outputs include:
+The checked files in `revision_checks/` document:
 
-- the complete Very High-suitability candidate list;
-- physical-assessment and screening results;
-- alternative-weight sensitivity summaries;
-- population-buffer sensitivity summaries; and
-- robust top-22 candidate comparisons.
+- percentile-normalisation robustness;
+- geometric-mean aggregation robustness;
+- Destination Demand Index internal-weight sensitivity;
+- spatial coverage and redundancy of the 22-, 14- and 10-site sets;
+- illustrative charging-bay operational-capacity scenarios; and
+- the confirmed duplicate-resolution log.
 
-The final supplementary tables can be added here after their contents have been verified for public release.
+The final spatial-data audit can be regenerated with `13G_Spatial_Data_Quality_Audit.py`. Its post-correction result is 232 unique fuel-station records, with no duplicate identifiers, exact coordinate duplicates or near-duplicate fuel-station pairs remaining.

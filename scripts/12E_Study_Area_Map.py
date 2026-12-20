@@ -7,7 +7,7 @@ Script:
 
 Research Objective:
 Produce a publication-quality study-area map showing the distribution
-of the 234 existing fuel stations examined in metropolitan Accra, Ghana.
+of the 232 unique existing fuel stations examined in metropolitan Accra, Ghana.
 
 Author:
 Sufyan Yakubu
@@ -123,18 +123,18 @@ if fuel_stations.crs is None:
         "reference system."
     )
 
-if len(fuel_stations) != 234:
+if len(fuel_stations) != 232:
 
     print(
         "\nWARNING:"
         f" The dataset contains {len(fuel_stations)} "
-        "stations rather than the expected 234."
+        "stations rather than the expected 232."
     )
 
 else:
 
     print(
-        "\nAll 234 fuel-station records were verified."
+        "\nAll 232 fuel-station records were verified."
     )
     
     # =====================================================
@@ -245,7 +245,7 @@ ax.set_ylim(
 
 
 # =====================================================
-# 11. Plot the 234 existing fuel stations
+# 11. Plot the 232 existing fuel stations
 # =====================================================
 
 fuel_stations_web.plot(
@@ -255,7 +255,7 @@ fuel_stations_web.plot(
     linewidth=0.6,
     markersize=28,
     alpha=0.90,
-    label="Existing fuel stations (n = 234)",
+    label="Existing fuel stations (n = 232)",
     zorder=3
 )
 
@@ -486,7 +486,7 @@ print(
 )
 
 print(
-    "1. All 234 existing fuel stations."
+    "1. All 232 existing fuel stations."
 )
 
 print(
@@ -512,6 +512,6 @@ print(
 
 print(
     "Figure X. Location of the study area and distribution "
-    "of the 234 existing fuel stations in metropolitan "
+    "of the 232 existing fuel stations in metropolitan "
     "Accra, Ghana."
 )

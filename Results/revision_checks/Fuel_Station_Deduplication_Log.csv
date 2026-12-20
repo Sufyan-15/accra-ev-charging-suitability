@@ -1,0 +1,4 @@
+Action,Station_ID,OSM_ID,Recorded_Name,Retained_Station_ID,Retained_OSM_ID,Reason,Verification
+Removed confirmed duplicate,FS170,node/6299269212,Total,FS019,way/777942075,Point representation duplicated the same physical fuel station mapped as an OSM area.,"Manual comparison of the two coordinates in Google Maps, 13 December 2026"
+Removed confirmed duplicate,FS103,node/4305848900,Total,FS020,way/879392589,Point representation duplicated the same physical fuel station mapped as an OSM area.,"Manual comparison of the two coordinates in Google Maps, 13 December 2026"
+Updated retained identity,FS020,way/879392589,Total,FS020,way/879392589,Transferred the verified Total name and brand from duplicate point FS103 to the retained area record.,"Manual comparison of the two coordinates in Google Maps, 13 December 2026"

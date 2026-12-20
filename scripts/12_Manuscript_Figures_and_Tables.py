@@ -1133,7 +1133,7 @@ station_key_axis = figure_3.add_subplot(
 
 
 # -----------------------------------------------------
-# Plot all 234 fuel stations as geographic context
+# Plot all fuel stations in the cleaned analytical dataset as geographic context
 # -----------------------------------------------------
 
 all_stations_map.plot(
